@@ -1,0 +1,21 @@
+{
+    "name": "Banua Realty Media",
+    "short_name": "Banua Realty",
+    "description": "Portal jasa periklanan properti Banjarmasin dan Banjarbaru",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#0B1F3B",
+    "theme_color": "#0B1F3B",
+    "icons": [
+        {
+            "src": "/icon-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "/icon-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
